@@ -27,8 +27,9 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-The Yelp dataset is not included. Download the Yelp Open Dataset for
-educational use, save it as `data\yelp-open-dataset.zip`, then run:
+The Yelp dataset is not included. Download the
+[Yelp Open Dataset](https://business.yelp.com/data/resources/open-dataset/)
+for educational use, save it as `data\yelp-open-dataset.zip`, then run:
 
 ```powershell
 python -m scripts.prepare_yelp_dataset
