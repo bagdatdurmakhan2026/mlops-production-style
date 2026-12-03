@@ -1,6 +1,10 @@
+from pathlib import Path
+
 import pandas as pd
-df = pd.read_csv('data/bangalore-restaurants.csv')
+
+data_path = Path(__file__).resolve().parent.parent / "data" / "yelp-restaurants.csv"
+df = pd.read_csv(data_path)
 print(df.info())
 print(df.head())
-print(df['rate'].head(10))
-print(df['approx_cost(for two people)'].unique()[:20])
+print(df["stars"].head(10))
+print(df["categories"].value_counts().head(20))
