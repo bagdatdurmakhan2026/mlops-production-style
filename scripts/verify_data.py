@@ -8,7 +8,12 @@ CHECKSUMS_PATH = DATA_DIR / "checksums.sha256"
 
 
 def main() -> None:
-    for name in ("bangalore-restaurants.csv", "zomato_astana_dirty_full.csv"):
+    for name in (
+        "yelp-restaurants.csv",
+        "yelp-restaurant-reviews.csv",
+        "yelp-restaurant-review-text.csv.gz",
+        "zomato_astana_dirty_full.csv",
+    ):
         dataset_path = DATA_DIR / name
         checksum = verify_dataset_checksum(dataset_path, CHECKSUMS_PATH)
         print(f"OK {name} sha256={checksum}")
